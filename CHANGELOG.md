@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.3](https://github.com/Project-Colony/Artemis/compare/v0.1.2...v0.1.3) (2026-12-04)
+
+
+### Fixes
+
+* **deps:** bump allocator-api2 from 0.2.21 to 0.2.22 ([#40](https://github.com/Project-Colony/Artemis/issues/40)) ([9d2451e](https://github.com/Project-Colony/Artemis/commit/9d2451ef7c543d51b835969023fdc5cc4cc44f89))
+* **deps:** bump the cargo-minor group with 8 updates ([#42](https://github.com/Project-Colony/Artemis/issues/42)) ([7785522](https://github.com/Project-Colony/Artemis/commit/7785522ec06c791d7fa46d7dc70acdaa3c3ad96f))
+
 ## [0.1.2](https://github.com/Project-Colony/Artemis/compare/v0.1.1...v0.1.2) (2026-11-09)
 
 
