@@ -45,6 +45,9 @@ impl QuicTransport {
             certified_key.signing_key.serialize_der(),
         ));
         let cert_fingerprint = hex_fingerprint(&cert);
+        // rustls 0.23.48 deprecates the ring provider because it has no
+        // post-quantum algorithms. It is the one provider this crate builds with.
+        #[allow(deprecated)]
         let provider = Arc::new(rustls::crypto::ring::default_provider());
 
         // Server side: a client certificate is mandatory and must sign the
