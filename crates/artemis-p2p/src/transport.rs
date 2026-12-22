@@ -46,8 +46,7 @@ impl QuicTransport {
         ));
         let cert_fingerprint = hex_fingerprint(&cert);
         // rustls 0.23.48 deprecates the ring provider because it has no
-        // post-quantum key exchange. It still gets fixes, and it is the one
-        // provider this crate builds with.
+        // post-quantum algorithms. It is the one provider this crate builds with.
         #[allow(deprecated)]
         let provider = Arc::new(rustls::crypto::ring::default_provider());
 
