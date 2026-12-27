@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.4](https://github.com/Project-Colony/Artemis/compare/v0.1.3...v0.1.4) (2026-12-25)
+
+
+### Fixes
+
+* **deps:** bump the cargo-minor group across 1 directory with 72 updates ([#51](https://github.com/Project-Colony/Artemis/issues/51)) ([f22b904](https://github.com/Project-Colony/Artemis/commit/f22b9041bf2b438b8757eea52189ee1ab3bb2333))
+* **deps:** update rustls to 0.23.49 and keep the ring provider ([#47](https://github.com/Project-Colony/Artemis/issues/47)) ([b16420c](https://github.com/Project-Colony/Artemis/commit/b16420cfb97d75535714183d7b0efd518b10bc95))
+
 ## [0.1.3](https://github.com/Project-Colony/Artemis/compare/v0.1.2...v0.1.3) (2026-12-04)
 
 
