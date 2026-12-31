@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.5](https://github.com/Project-Colony/Artemis/compare/v0.1.4...v0.1.5) (2026-12-31)
+
+
+### Fixes
+
+* **deps:** update the dependencies ([#52](https://github.com/Project-Colony/Artemis/issues/52)) ([25a5270](https://github.com/Project-Colony/Artemis/commit/25a52701d1d14686be28a875675dfa629b69ee0c))
+
 ## [0.1.4](https://github.com/Project-Colony/Artemis/compare/v0.1.3...v0.1.4) (2026-12-25)
 
 

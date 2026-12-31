@@ -155,7 +155,7 @@ checksum = "47a64a0fd06e123e9e3cf3ad01432af17dcab8185e8023edcf184fe696f9675d"
 
 [[package]]
 name = "artemis-auth"
-version = "0.1.4"
+version = "0.1.5"
 dependencies = [
  "artemis-core",
  "reqwest",
@@ -166,7 +166,7 @@ dependencies = [
 
 [[package]]
 name = "artemis-client"
-version = "0.1.4"
+version = "0.1.5"
 dependencies = [
  "artemis-core",
  "artemis-p2p",
@@ -187,7 +187,7 @@ dependencies = [
 
 [[package]]
 name = "artemis-core"
-version = "0.1.4"
+version = "0.1.5"
 dependencies = [
  "chrono",
  "serde",
@@ -197,7 +197,7 @@ dependencies = [
 
 [[package]]
 name = "artemis-p2p"
-version = "0.1.4"
+version = "0.1.5"
 dependencies = [
  "artemis-core",
  "base64 0.23.1",
@@ -223,7 +223,7 @@ dependencies = [
 
 [[package]]
 name = "artemis-server"
-version = "0.1.4"
+version = "0.1.5"
 dependencies = [
  "anyhow",
  "artemis-auth",
