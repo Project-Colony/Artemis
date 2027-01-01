@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.6](https://github.com/Project-Colony/Artemis/compare/v0.1.5...v0.1.6) (2027-01-01)
+
+
+### Fixes
+
+* **deps:** bump smallvec from 1.16.6 to 1.16.8 ([#59](https://github.com/Project-Colony/Artemis/issues/59)) ([4128734](https://github.com/Project-Colony/Artemis/commit/41287340de1ec3fe8094f5a51659701f5664718d))
+* **deps:** bump the cargo-minor group with 10 updates ([#55](https://github.com/Project-Colony/Artemis/issues/55)) ([5a4befb](https://github.com/Project-Colony/Artemis/commit/5a4befb2096c1ecef45c8aada359ebb4684ee4af))
+* **deps:** bump zbus_macros from 5.19.2 to 5.19.3 ([#57](https://github.com/Project-Colony/Artemis/issues/57)) ([4ce11d9](https://github.com/Project-Colony/Artemis/commit/4ce11d96b92b618d59b26e94544aab43d0211e43))
+
 ## [0.1.5](https://github.com/Project-Colony/Artemis/compare/v0.1.4...v0.1.5) (2026-12-31)
 
 
